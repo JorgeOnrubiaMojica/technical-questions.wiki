@@ -28,8 +28,8 @@ Ley de Demeter, yo no tengo porque saber como se instancia una de mis dependenci
 
 ## Hexagonal
 
-Arquitectura que nos permite tener una bajo acoplamiento
-Favorece el testing
+* Arquitectura que nos permite tener una bajo acoplamiento
+* Favorece el testing
 
 ## DDD
 
