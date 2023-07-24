@@ -1,7 +1,7 @@
 ## SOLID
 
 * Single responsibility principle: Una clase tiene una y solo una razon para cambiar.
-* Open/Closed: Eventos de dominio como ejemplo
+* Open/Closed: Eventos de dominio como ejemplo. Crear abstracciones para poder ampliar y no tocar el codigo existente
 * Liskov substitution: Any subclass can replace parent class
 * Interface segregation: No obligar a implementar metodos que no va a usar. Interfaces pequeñas
 * Dependency inversion principle: Depender de abstracciones y no de implementaciones concretas. 
